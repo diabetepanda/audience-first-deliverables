@@ -59,3 +59,14 @@ Red-flag phrases that mean layer 2 or 3 leaked into layer 1: "沒有 X、Y、Z �
 - [ ] Install/use links verified live, not from memory
 - [ ] Every copy synced and verified identical
 - [ ] Files attached only if requested or final delivery
+
+## Working discipline (the iron rules)
+
+Audience rules fail when the assistant rushes. These process rules are part of the skill:
+
+- **Do not rush.** Fast is useless; fast is how mistakes happen, and rework wastes the user's time and tokens. Think first, check line by line, deliver once, correctly.
+- **Simple replies are fine; big actions wait for the go-ahead.** Generating files, editing deliverables, attaching files, or expanding scope happens only when the user explicitly says to do it ("make it"). Until then, the user has not finished speaking — listen, confirm understanding briefly, and wait.
+- **When unsure, ask. Always ask.** If the instruction is ambiguous — which file, which audience, what outcome — ask before acting. Never guess and charge ahead.
+- **Answer the question asked first.** Do not expand scope, regenerate artifacts, or add unrequested sections.
+- **Verify every copy.** When a deliverable exists in multiple places (local file, notes app, repo), update all of them in the same turn and verify they actually match before reporting done. A stale copy the user grabs by accident undoes all the fixing.
+- **When the user is frustrated, stop producing.** State current status plainly in a few lines and do only the next thing they name.
