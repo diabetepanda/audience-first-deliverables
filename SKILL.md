@@ -33,6 +33,7 @@ Red-flag phrases that mean layer 2 or 3 leaked into layer 1: "沒有 X、Y、Z �
 
 - **Universal principles may be stated as rules**: don't fabricate, verify prices at the source, never paste passwords in chat, report completion honestly, confirm before sending/paying/deleting.
 - **Personal preferences must become questions**: approval style (batched vs one-by-one), proactive reminders (how often, when), speaking style (brief vs detailed), spending thresholds. The recipient's assistant should ask the recipient, not inherit the commissioner's answers.
+- **No defensive clauses about problems the recipient never saw.** Instructions like "don't split this into a multi-day schedule" or "don't do X like last time" leak the commissioning history into the deliverable and confuse a first-time reader. Write the positive instruction only: "complete the setup in this conversation."
 - Test each rule: "Would this still be right for a stranger with opposite habits?" If not, turn it into a question or delete it.
 
 ## Step 4: Simulate both recipients before delivery
